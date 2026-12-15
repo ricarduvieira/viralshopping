@@ -56,7 +56,7 @@ Todos os modelos respeitam a gramática POV (`gramatica-pov.md`) e a bíblia de 
 | 3 | resultado | produto em uso, mãos relaxadas; fim estável | quadro-ponte |
 
 **Fone:** fone com fio embolado + barulho de metrô → fone sem fio, colocar (sair pela borda
-superior) → som abafado/música.
+superior) → o barulho do metrô some e fica só um ambiente baixo e abafado (isolamento, sem música).
 **Blusa:** blusa velha amassada/sem caimento puxada do cabide → a nova, lisa, alisada com a mão →
 POV olhando para baixo já vestida.
 
@@ -102,7 +102,9 @@ produto. Cada lugar tem seu próprio bloco SET na bíblia (SET_A, SET_B, SET_C) 
 **Para quê:** mostrar acabamento e materiais; ótimo com música (cortes no ritmo).
 **Ritmo:** rápido, clipes de 4 s, um detalhe por clipe; cortes secos.
 **Câmera:** macro POV, quase encostando; foco curto; luz rasante para mostrar textura.
-**Som:** `generate_audio` pode ficar desligado; a trilha entra na edição e os cortes seguem a batida.
+**Som:** com trilha, `generate_audio` pode ficar desligado e os cortes seguem a batida.
+**No piloto (sem trilha):** cada clipe tem um foley curto e marcante (clique, deslizar, roçar de
+tecido) e o próprio som vira o ritmo: cada corte cai logo após o som do clipe anterior terminar.
 **Cenário:** fundo único e escuro ou neutro, para o produto saltar.
 
 | Clipe | Detalhe (exemplo) | Ligação |

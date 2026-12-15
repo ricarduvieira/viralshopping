@@ -74,6 +74,12 @@ gerar texto na tela (sai deformado).
 
 ## 7. Som (estratégia híbrida)
 
+> **Piloto (decisão de 15/12/2026):** só a camada de foley e ambiente, gerada pelo Veo.
+> Trilha e narração ficam para depois. Em todo prompt do piloto: `generate_audio: true` e
+> AUDIO = foley das ações + ambiente do lugar + "no music, no speech, no voiceover".
+> As exceções abaixo que dependem de música (modelo 5 sem áudio, música abafada no fone)
+> não valem no piloto — veja as alternativas em `modelos-apresentacao.md`.
+
 O áudio do Veo é forte no que está **sincronizado com a imagem** (o clique quando o dedo aperta, o
 tecido quando a mão alisa) e fraco no que precisa ser **igual entre clipes** (música e voz mudam a
 cada geração). Por isso o som é dividido em camadas:

@@ -6,8 +6,19 @@ service-account*.json
 # binários do MCP (baixados da release oficial, não versionar)
 tools/
 
+# referências de terceiros: só métricas e análise vão para o git
+projetos/referencias/*/video.*
+projetos/referencias/*/quadros/
+
 # vídeos e quadros gerados
 projetos/*/clipes/
 projetos/*/frames/
 projetos/*/final/
 *.mp4
+
+# Ingestão de produtos: fotos de terceiros ficam só locais
+projetos/produtos/*/avaliacoes/
+projetos/produtos/*/vendedor/
+projetos/produtos/*/refs/
+projetos/produtos/*/_folhas/
+projetos/produtos/*/*/clipes/

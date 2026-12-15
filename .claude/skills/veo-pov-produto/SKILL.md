@@ -20,6 +20,8 @@ planejada fora dele — por texto idêntico, imagens de referência e quadros-po
 - `references/categorias.md` — regras por tipo de produto (fones, roupas, cosméticos…). Leia na etapa 1.
 - `references/gramatica-pov.md` — estrutura narrativa, câmera, mãos, cortes, cenografia, luz, som. Leia na etapa 3.
 - `references/veo-prompt.md` — recursos do Veo, estrutura fixa do prompt e checklist de revisão. Leia na etapa 4.
+- `references/artefatos.md` — taxonomia de artefatos, regras de prevenção, QC com métricas e
+  correção. Leia nas etapas 3 (escolha de ações), 4 (invariantes e Avoid) e 5 (QC de cada clipe).
 - `projetos/*/` na raiz do repositório — pacotes já aprovados (ex.: fone de ouvido, blusa). Quando
   existirem, use-os como padrão de qualidade e formato.
 
@@ -30,6 +32,17 @@ Colete (pergunte só o que faltar; proponha padrões para o resto):
 - produto: nome, material, cores, tamanho, detalhes que não podem mudar, imagens de referência
 - categoria (leia a seção dela em `categorias.md`)
 - objetivo do vídeo e público
+
+**Referências mínimas do produto (bloqueia a geração se faltar):**
+1. **frente** — identidade da peça, de preferência sem corpo (packshot/flat lay);
+2. **costas** — sem ela o modelo inventa o verso ou "vira" a peça e volta (reverso);
+3. **escala em perspectiva** — a peça junto de algo de tamanho conhecido (mãos, cama, mesa) e as
+   medidas reais no prompt ("44 cm long, about two and a half adult hands"); sem escala a peça
+   erguida estica e vira outra coisa.
+
+Fotos do vendedor e do comprador são só fonte: as do comprador nunca vão para o Veo/Flow. Se o
+vendedor não tiver costas ou escala, gere no Nano Banana com base no que as fotos mostram e peça
+aprovação; se nenhuma foto mostrar o verso, não mostre o verso nos vídeos.
 
 Depois, **o usuário escolhe o modelo de apresentação**. Mostre o menu de
 `modelos-apresentacao.md` (7 modelos, uma linha cada) e, abaixo, a sua sugestão de 1–2 modelos
@@ -65,10 +78,14 @@ Gere clipe a clipe, em ordem, porque o clipe N+1 depende do último quadro do N:
 1. envie fotos de referência e quadros-ponte ao bucket (`gcloud storage cp`)
 2. chame a ferramenta do clipe com `output_directory` = `projetos/<projeto>/clipes/`
    e `output_filename` = `clipe01`, `clipe02`…
-3. passe o checklist de revisão; se reprovar, ajuste só STATE/ACTION e regere com o mesmo seed
+3. rode o QC de `artefatos.md` (métricas + folha de contato + checklist); registre os artefatos;
+   se houver crítico de produto, regere com primeiro quadro/referência; senão marque a janela limpa
+   ou ajuste só STATE/ACTION e regere com o mesmo seed
 4. extraia o último quadro (ffmpeg) para o próximo clipe
 
-Sem o MCP, entregue o pacote para o usuário colar no Flow.
+Sem o MCP, gere pelo Flow (navegador). No plano gratuito só há o Veo 3.1 Lite, que **não usa
+imagens de referência**: gere antes o primeiro quadro no Nano Banana (produto exato + mãos +
+cenário) e use-o como "Início" do vídeo — texto sozinho troca a identidade do produto.
 
 ### 6. Montagem e histórico
 Junte os clipes na ordem (ffmpeg concat), deixe ~1 s limpo no final para texto/CTA e coloque uma

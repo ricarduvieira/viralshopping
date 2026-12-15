@@ -17,8 +17,8 @@ mecanismos (dobrar, ajustar a haste, encaixar no case), som (o momento de coloca
 
 **Como resolver "colocar na cabeça" em primeira pessoa:** a câmera é o olho, então o fone não
 aparece na cabeça. Mostre as mãos subindo com o fone até ele sair pela borda superior; no mesmo
-instante o áudio muda de ambiente de quarto para música abafada/fechada. O som faz o trabalho
-visual. É o único caso em que a regra "sem música" é quebrada — de propósito, como recompensa.
+instante o ambiente do lugar fica abafado e distante, como quando o fone isola o som. O som faz o
+trabalho visual. (Fora do piloto, dá para trocar esse silêncio por música abafada, como recompensa.)
 
 **Pontos fracos no Veo e como evitar:**
 - Logo pequeno em superfície curva deforma → não peça logo legível na concha; use o plano de
@@ -37,7 +37,8 @@ visual. É o único caso em que a regra "sem música" é quebrada — de propós
 costura, gola), e o "vestida em mim".
 
 **Ações boas para POV (uma por clipe):**
-- tirar a peça dobrada de uma sacola/caixa de papel e desdobrar no ar segurando pelos ombros
+- tirar a peça dobrada de uma caixa de papel e **abrir sobre a cama/bancada** (desdobrar no ar só
+  se a peça tiver ombros/alças reais para segurar)
 - esfregar o tecido entre polegar e indicador (textura, close)
 - passar a mão espalmada sobre a peça estendida na cama/bancada (maciez, caimento)
 - mostrar um detalhe (abrir um botão, puxar a barra para mostrar a costura)
@@ -60,6 +61,25 @@ costura, gola), e o "vestida em mim".
   com estampa, use imagem de referência em todos os clipes.
 - Cor do tecido varia com a luz → nome de cor + material ("dusty rose ribbed cotton knit").
 - Botões/renda mudam de quantidade → diga o número ("three small pearl buttons").
+
+**Falhas já vistas (piloto blusa peplum tomara que caia, 15/12/2026) — ver `artefatos.md`:**
+
+| Situação | Falha | Regra |
+|---|---|---|
+| peça sem alça erguida no ar | modelo inventa ombros e gola redonda (3/3 clipes) | manter **apoiada**; se erguer, segurar pelas laterais da cintura, peplum pendendo |
+| referência vestida numa modelo | bojo moldado no busto | usar packshot/flat lay da peça como referência |
+| saco plástico transparente | peça atravessa o plástico; saco vira película | caixa de papel kraft com tampa |
+| papel de seda colorido | muda de cor durante o clipe | papel de seda branco ou nenhum |
+| desdobrar em um clipe só | salto dobrada→aberta em 0,25 s | clipe próprio só para abrir, 4–6 s, movimento lento |
+| mãos entrando no 1º segundo | borrão de entrada | começar com mãos já sobre a peça |
+| fita amarrada em volta da caixa + "desfazer o laço" | laço nunca desfeito; fita some da base e do laço | laço só na tampa ou nenhum; desfazer em clipe próprio |
+| peça dentro de saco plástico fechado | saco "descascado" como tampa, sai inteiro sem abrir | começar com o saco já aberto e a peça meio para fora, ou sem saco; abrir o saco em clipe próprio |
+| papel de seda por cima da peça | mão puxa a peça através do papel | caixa já aberta com a peça à vista, ou afastar o papel em clipe próprio |
+| pegar por baixo e erguer | pegada "salta" do peplum para o ombro | dizer o ponto de pegada e "keeps that grip"; trocar de pegada só soltando |
+| erguer a peça com a caixa ainda precisando de apoio | surge uma 3ª mão segurando a caixa | caixa apoiada e aberta antes; papel de cada mão no prompt; "exactly two hands" |
+
+Invariantes para tomara que caia (cole em todo prompt): "strapless, bare straight top edge with a
+thin folded band, no straps, no shoulders, no sleeves, no neckline opening, no padded cups".
 
 **Áudio:** farfalhar do tecido, papel de seda da embalagem, ambiente baixo.
 
