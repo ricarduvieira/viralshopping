@@ -1,0 +1,13 @@
+# credenciais e configuração local
+.env
+*.json.key
+service-account*.json
+
+# binários do MCP (baixados da release oficial, não versionar)
+tools/
+
+# vídeos e quadros gerados
+projetos/*/clipes/
+projetos/*/frames/
+projetos/*/final/
+*.mp4

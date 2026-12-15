@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "veo": {
+      "command": "${VEO_MCP_BIN:-C:\\viralshopping\\tools\\genmedia\\mcp-veo-go.exe}",
+      "args": ["-transport", "stdio"],
+      "env": {
+        "GOOGLE_CLOUD_PROJECT": "${GOOGLE_CLOUD_PROJECT}",
+        "GOOGLE_CLOUD_LOCATION": "${GOOGLE_CLOUD_LOCATION:-us-central1}",
+        "GENMEDIA_BUCKET": "${GENMEDIA_BUCKET}"
+      }
+    }
+  }
+}
