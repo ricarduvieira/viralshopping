@@ -86,6 +86,9 @@ Gere clipe a clipe, em ordem, porque o clipe N+1 depende do último quadro do N:
 Sem o MCP, gere pelo Flow (navegador). No plano gratuito só há o Veo 3.1 Lite, que **não usa
 imagens de referência**: gere antes o primeiro quadro no Nano Banana (produto exato + mãos +
 cenário) e use-o como "Início" do vídeo — texto sozinho troca a identidade do produto.
+Se um vídeo falhar duas vezes ("Não foi possível gerar o vídeo"), ligue "Retornar vídeos sem
+áudio" nas configurações do projeto e repita — a falha costuma vir da geração de áudio (ver regra
+12 em `references/artefatos.md`).
 
 ### 6. Montagem e histórico
 Junte os clipes na ordem (ffmpeg concat), deixe ~1 s limpo no final para texto/CTA e coloque uma

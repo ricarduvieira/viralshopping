@@ -31,6 +31,7 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
 | Cena | deformação de objeto secundário | calça dobrada gira e muda de forma sozinha |
 | Câmera | movimento não pedido | câmera sobe e mostra a cabeceira |
 | Áudio | falha / volume | "falha ao gerar áudio"; −42 LUFS |
+| Áudio | áudio não segue o roteiro | metrô deveria abafar quando o fone sai; o nível fica plano o clipe todo |
 
 ## 2. Prevenção (antes de gerar) — regras
 
@@ -74,6 +75,17 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
    descreva o que a câmera deve ver ("the ribs visibly open, showing the gaps between them"), não só o
    gesto. Diga também o que a mão faz depois ("rests beside it", "hands stay in frame until the end"),
    senão o modelo improvisa: repete o gesto ou tira as mãos do quadro.
+8f. **A pose final das mãos precisa de contato.** "Hands stay in frame until the end" só funcionou
+   quando a mão tinha o que segurar ou onde apoiar (fone, rodada 1: 14 e 15 ok; 11 e 12 com as mãos
+   saindo no último 1 s). Escreva a pose final com contato ("the right hand keeps resting on the
+   ear cup", "both hands keep holding it") em vez de soltar o produto.
+8g. **Mecanismo pequeno pede quadro final.** Ajustes de poucos centímetros (deslizar a haste, abrir
+   uma trava) o Lite troca por um gesto parecido (girou a concha em vez de deslizar). Para mostrar o
+   resultado do mecanismo, gere também o quadro "Fim" com o mecanismo já no estado final, ou use
+   um plano fechado só da peça que se move.
+8h. **"Sair pela borda" vira ida e volta.** Pedir que o produto saia por uma borda e o plano
+   continue vazio fez o modelo trazer o produto de volta e sair pela borda oposta (fone, clipe 13).
+   Planeje o corte na edição no instante em que o produto some, em vez de pedir segundos de cena vazia.
 9. **Câmera travada.** "Static framing, no tilt, no zoom" quando o plano não pede movimento.
 10. **Cada objeto muda de estado por uma ação visível, uma de cada vez.** Liste os objetos da cena e o
     estado de cada um (fita: amarrada → solta → fora; tampa: fechada → aberta; papel: cobrindo →
@@ -87,6 +99,14 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
 12. **Áudio:** prefira descrever 1–2 sons simples. No Flow gratuito o áudio falha ou sai baixo com
     frequência (rodada 2: 2 de 5 mudos, 3 de 5 entre −35 e −41 LUFS); planeje foley/normalização na
     montagem desde o início.
+    - **Não peça mudança de som como efeito narrativo** (ambiente que abafa, música que entra). Na
+      rodada do fone o metrô ficou num nível plano do começo ao fim. Gere o ambiente constante e
+      faça o efeito na edição (passa-baixa + queda de volume no corte).
+    - **Geração que falha costuma ser o áudio.** No Flow gratuito, "Falha – Não foi possível gerar o
+      vídeo" (às vezes "Falha ao gerar áudio") voltou a acontecer com o mesmo prompt e passou de
+      primeira com "Retornar vídeos sem áudio" ligado nas configurações do projeto. Tirar a marca
+      do prompt não resolveu. Regra: falhou uma vez → "Tentar de novo"; falhou de novo → ligue o
+      "sem áudio" e repita (a falha é reembolsada). Registre quais clipes saíram mudos.
 
 ## 3. Detecção (depois de gerar) — QC obrigatório
 

@@ -11,7 +11,8 @@ mecanismos (dobrar, ajustar a haste, encaixar no case), som (o momento de coloca
 **Ações boas para POV (uma por clipe):**
 - abrir o case/caixa e tirar o fone
 - apertar a almofada com o polegar para mostrar a espuma voltando
-- deslizar a haste para ajustar o tamanho (clique)
+- deslizar a haste para ajustar o tamanho (clique) — só com quadro "Fim" mostrando a haste
+  estendida ou em plano fechado; sem isso o Lite gira a concha (rodada 1, nota 6)
 - dobrar/girar as conchas
 - levar o fone para cima, saindo pelo topo do quadro (= "colocar na cabeça")
 
@@ -19,6 +20,13 @@ mecanismos (dobrar, ajustar a haste, encaixar no case), som (o momento de coloca
 aparece na cabeça. Mostre as mãos subindo com o fone até ele sair pela borda superior; no mesmo
 instante o ambiente do lugar fica abafado e distante, como quando o fone isola o som. O som faz o
 trabalho visual. (Fora do piloto, dá para trocar esse silêncio por música abafada, como recompensa.)
+**Na rodada 1 o Veo não fez o abafamento** (som plano) e trouxe o fone de volta pela borda de baixo
+(nota 5). Gere só a subida com ambiente constante, corte no instante em que o fone some
+(≈4,5 s) e faça o abafamento na edição.
+
+**Modelos que funcionaram (rodada 1, nota 8):** erguer o fone da mesa e segurá-lo no ar até o fim
+(home office), e tirar da caixa aberta segurando uma concha em cada mão (presente). Apertar a
+almofada com o polegar deu 7, com as mãos saindo no último segundo.
 
 **Pontos fracos no Veo e como evitar:**
 - Logo pequeno em superfície curva deforma → não peça logo legível na concha; use o plano de
