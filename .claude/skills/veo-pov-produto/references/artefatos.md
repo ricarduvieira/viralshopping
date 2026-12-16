@@ -2,7 +2,7 @@
 
 Artefato = falha visual ou de movimento criada pelo modelo: deformação, objeto que surge ou some,
 troca de identidade do produto, anatomia errada, física impossível, cintilação, borrão.
-Base: piloto da blusa peplum (15/12/2026, `projetos/produtos/blusa-peplum-tricot/piloto-2026-12-15/analise/artefatos.md`)
+Base: piloto e rodada 2 da blusa peplum (15/12/2026, `projetos/produtos/blusa-peplum-tricot/*/analise/artefatos.md`)
 e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 3, 4 e 5.
 
 ## 1. Taxonomia (use estes nomes no relatório)
@@ -26,6 +26,9 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
 | Anatomia | braço/dedos | antebraço longo demais; dedos fundidos ao tecido |
 | Temporal | borrão, cintilação, estalo | entrada rápida borrada; peplum "estala" |
 | Temporal | **reverso (ping-pong)** | blusa "vira" até a metade e volta pelo mesmo caminho; nunca mostra as costas |
+| Ação | **ação diferente do pedido** | quadro inicial com mãos sobre a blusa → o vídeo alisa a blusa em vez de deslizar ao lado; argolas pousadas sobre a peça, não ao lado |
+| Ação | ação não pedida | mãos saem do quadro no fim; gesto repetido |
+| Cena | deformação de objeto secundário | calça dobrada gira e muda de forma sozinha |
 | Câmera | movimento não pedido | câmera sobe e mostra a cabeceira |
 | Áudio | falha / volume | "falha ao gerar áudio"; −42 LUFS |
 
@@ -37,6 +40,9 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
    - **primeiro quadro** gerado no Nano Banana com o produto exato + mãos + cenário, aprovado pelo
      usuário, e então imagem→vídeo (vale no Lite e no Flow gratuito);
    - último quadro também, quando o fim importa (o primeiro quadro é seguido com mais força que o último).
+   - **O primeiro quadro manda mais que o texto.** A pose de partida tem que ser o começo da ação
+     pedida: se o prompt diz "mãos ao lado, sem tocar" e o quadro mostra as mãos sobre a peça, o vídeo
+     segue o quadro. Reprove o quadro se a pose não bater com a ação, mesmo com produto, mãos e cor certos.
 2. **Referência de produto sem corpo.** Use packshot/flat lay da peça (Nano Banana a partir da foto
    do vendedor) — foto vestida em modelo ensina formas do corpo (bojo, ombro).
 3. **Ações fisicamente fáceis.** Uma ação por clipe; 4–6 s; sem materiais transparentes ou
@@ -57,6 +63,17 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
    a peça à frente que conhece (reverso). Para mostrar as costas: corte seco para um clipe cujo
    primeiro quadro já mostra as costas, ou use primeiro quadro = frente e último quadro = costas
    (a interpolação obriga o avanço). Em geral, ação de ida e volta no mesmo clipe convida ao reverso.
+8c. **Cor ancorada.** Meça a cor da referência (matiz/saturação) antes de gerar. No prompt, nomeie a
+   cor e o que ela não é ("bright true red, not crimson, not burgundy, not orange-red"), peça luz
+   frontal ou lateral uniforme e evite contraluz, que escurece a peça. Reprove o quadro inicial se
+   a cor fugir mais de 2° da referência.
+8d. **Objetos de apoio têm invariantes.** Todo objeto além do produto (calça, joia, cabide, caixa)
+   ganha uma frase de que não muda ("the folded jeans stay exactly as they are, nothing else moves"),
+   ou sai da cena. Sem isso, o modelo o deforma enquanto as mãos trabalham ao lado.
+8e. **Gesto pequeno, resultado visível.** Em ações de detalhe (esticar, apertar, mostrar textura),
+   descreva o que a câmera deve ver ("the ribs visibly open, showing the gaps between them"), não só o
+   gesto. Diga também o que a mão faz depois ("rests beside it", "hands stay in frame until the end"),
+   senão o modelo improvisa: repete o gesto ou tira as mãos do quadro.
 9. **Câmera travada.** "Static framing, no tilt, no zoom" quando o plano não pede movimento.
 10. **Cada objeto muda de estado por uma ação visível, uma de cada vez.** Liste os objetos da cena e o
     estado de cada um (fita: amarrada → solta → fora; tampa: fechada → aberta; papel: cobrindo →
@@ -67,7 +84,9 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
 11. **Pegada fixa.** Diga onde cada mão segura e que ela não muda ("right hand grips the hem at the
     left side and keeps that grip while lifting"). Para trocar o ponto de pegada, a mão precisa soltar
     e pegar de novo — de preferência em outro clipe.
-12. **Áudio:** prefira descrever 1–2 sons simples. Se o Flow falhar no áudio, gere mudo e faça foley na montagem.
+12. **Áudio:** prefira descrever 1–2 sons simples. No Flow gratuito o áudio falha ou sai baixo com
+    frequência (rodada 2: 2 de 5 mudos, 3 de 5 entre −35 e −41 LUFS); planeje foley/normalização na
+    montagem desde o início.
 
 ## 3. Detecção (depois de gerar) — QC obrigatório
 
@@ -112,6 +131,8 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
    - mãos: 5 dedos, sem fusão com objetos, braço com tamanho natural?
    - objetos atravessam uns aos outros? algo muda de estado sem ação visível?
    - a câmera fez movimento não pedido?
+   - **objetos de apoio** (calça, joia, cabide) continuam iguais do início ao fim?
+   - cada ação pediu um lugar ("ao lado de", "na borda")? o objeto foi parar **nesse** lugar?
 
 5. Registre cada artefato com ID, tempo, tipo, severidade (crítico/alto/médio/baixo) e métrica.
 

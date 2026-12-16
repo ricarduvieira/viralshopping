@@ -62,7 +62,7 @@ costura, gola), e o "vestida em mim".
 - Cor do tecido varia com a luz → nome de cor + material ("dusty rose ribbed cotton knit").
 - Botões/renda mudam de quantidade → diga o número ("three small pearl buttons").
 
-**Falhas já vistas (piloto blusa peplum tomara que caia, 15/12/2026) — ver `artefatos.md`:**
+**Falhas já vistas (piloto e rodada 2 da blusa peplum tomara que caia, 15/12/2026) — ver `artefatos.md`:**
 
 | Situação | Falha | Regra |
 |---|---|---|
@@ -74,6 +74,10 @@ costura, gola), e o "vestida em mim".
 | mãos entrando no 1º segundo | borrão de entrada | começar com mãos já sobre a peça |
 | fita amarrada em volta da caixa + "desfazer o laço" | laço nunca desfeito; fita some da base e do laço | laço só na tampa ou nenhum; desfazer em clipe próprio |
 | peça dentro de saco plástico fechado | saco "descascado" como tampa, sai inteiro sem abrir | começar com o saco já aberto e a peça meio para fora, ou sem saco; abrir o saco em clipe próprio |
+| mãos "ao lado" da peça, mas o quadro inicial já as mostra sobre ela (rodada 2) | o vídeo segue o quadro e alisa a peça | gerar o quadro inicial com a pose exata de partida; reprovar se não bater |
+| acessório pousado "ao lado" da peça (rodada 2) | brinco pousado sobre o peplum | dizer o lugar e o que não é ("on the sheet, not on the top"); conferir na passada A |
+| peça de apoio no look (calça dobrada, rodada 2) | calça gira e muda de forma sozinha | invariante "stays exactly as it is" ou tirar da cena |
+| peça em cabide com presilhas (rodada 2) | sem artefato: melhor modelo para mostrar caimento sem deformar | usar como modelo padrão para "peça no ar" |
 | papel de seda por cima da peça | mão puxa a peça através do papel | caixa já aberta com a peça à vista, ou afastar o papel em clipe próprio |
 | pegar por baixo e erguer | pegada "salta" do peplum para o ombro | dizer o ponto de pegada e "keeps that grip"; trocar de pegada só soltando |
 | erguer a peça com a caixa ainda precisando de apoio | surge uma 3ª mão segurando a caixa | caixa apoiada e aberta antes; papel de cada mão no prompt; "exactly two hands" |
