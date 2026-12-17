@@ -22,12 +22,17 @@ planejada fora dele — por texto idêntico, imagens de referência e quadros-po
 - `references/veo-prompt.md` — recursos do Veo, estrutura fixa do prompt e checklist de revisão. Leia na etapa 4.
 - `references/artefatos.md` — taxonomia de artefatos, regras de prevenção, QC com métricas e
   correção. Leia nas etapas 3 (escolha de ações), 4 (invariantes e Avoid) e 5 (QC de cada clipe).
+- `references/locacao.md` — modelo "mãos POV em locação" (produto em ponto turístico ou lugar
+  marcante, ex.: Avenida Paulista, metrô). Leia quando o pedido vier com um **local**. As fichas
+  dos locais ficam em `projetos/referencias/locais/`.
 - `projetos/*/` na raiz do repositório — pacotes já aprovados (ex.: fone de ouvido, blusa). Quando
   existirem, use-os como padrão de qualidade e formato.
 
 ## Fluxo
 
 ### 1. Briefing e escolha do modelo
+Se o pedido for **link do produto + local** ("[link] — Avenida Paulista, 1 vídeo"), use o modelo
+de locação (`references/locacao.md`): ele reaproveita este fluxo e acrescenta a ficha do local.
 Colete (pergunte só o que faltar; proponha padrões para o resto):
 - produto: nome, material, cores, tamanho, detalhes que não podem mudar, imagens de referência
 - categoria (leia a seção dela em `categorias.md`)
