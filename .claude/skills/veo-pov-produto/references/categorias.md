@@ -13,7 +13,8 @@ mecanismos (dobrar, ajustar a haste, encaixar no case), som (o momento de coloca
 - apertar a almofada com o polegar para mostrar a espuma voltando
 - deslizar a haste para ajustar o tamanho (clique) — só com quadro "Fim" mostrando a haste
   estendida ou em plano fechado; sem isso o Lite gira a concha (rodada 1, nota 6)
-- dobrar/girar as conchas
+- ~~dobrar/girar as conchas~~ — risco ALTO (giro vira reverso ou troca de gesto); mostre o fone
+  já dobrado num clipe próprio
 - levar o fone para cima, saindo pelo topo do quadro (= "colocar na cabeça")
 
 **Como resolver "colocar na cabeça" em primeira pessoa:** a câmera é o olho, então o fone não

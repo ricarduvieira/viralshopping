@@ -11,7 +11,7 @@ O público decide em ~1,5 s se continua. Estrutura padrão para 16–24 s (2–3
 | Bloco | Tempo | Função | Plano típico |
 |---|---|---|---|
 | Gancho | 0–2 s | movimento ou revelação imediata, nada de abertura lenta | mão entra no quadro já pegando o produto |
-| Revelação | 2–6 s | mostrar o produto inteiro, rótulo legível | produto girado para a câmera, foco no rótulo |
+| Revelação | 2–6 s | mostrar o produto inteiro, rótulo legível | produto já de frente para a câmera, foco no rótulo (não girar: risco ALTO) |
 | Demonstração | 6–16 s | o produto *fazendo* o que promete | abrir, aplicar, encaixar, ligar |
 | Detalhe | 16–20 s | textura, material, acabamento | macro: gota, tecido, botão |
 | Fecho | 20–24 s | resultado + pausa para o texto/CTA de edição | produto pousado em posição "hero", mãos saem |

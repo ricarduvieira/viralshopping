@@ -56,6 +56,10 @@ diferentes — é isso que evita vídeos iguais com só o produto trocado. O mod
 número e duração dos clipes, câmera, ritmo, som e cenário; não force a estrutura padrão de 24 s
 quando o modelo pede outra.
 
+Se o pedido exigir uma ação de risco ALTO (girar o produto, mecanismo pequeno, tirar da cena…,
+ver `artefatos.md` §2b), avise já no briefing, proponha a substituição e só siga com o original se
+o usuário confirmar.
+
 Em seguida, leia `projetos/<produto>/historico.md` (se existir) e proponha valores para os
 **eixos de variação** (cenário, luz, mãos, paleta, gancho, ritmo) que ainda não foram usados com
 esse produto. O usuário pode ajustar.
@@ -67,9 +71,11 @@ a bíblia obriga a refazer clipes.
 
 ### 3. Lista de planos
 Monte uma tabela com, para cada clipe: número, bloco narrativo (gancho/revelação/…), tipo de plano,
-ação única, estado de entrada, estado de saída, técnica de ligação com o anterior (quadro-ponte,
-corte no movimento, corte seco para detalhe) e áudio. Verifique que o estado de saída de cada
-plano é o estado de entrada do seguinte.
+ação única, **risco da ação** (ALTO/MÉDIO/BAIXO, `artefatos.md` §2b), **substituição aplicada**
+(se havia ação ALTO), estado de entrada, estado de saída, técnica de ligação com o anterior
+(quadro-ponte, corte no movimento, corte seco para detalhe) e áudio. Nenhum plano ALTO vai para
+geração e há no máximo 1 MÉDIO por rodada. Verifique que o estado de saída de cada plano é o
+estado de entrada do seguinte.
 
 ### 4. Prompts
 Para cada clipe, um prompt na estrutura fixa de `veo-prompt.md`, com os blocos da bíblia colados
@@ -91,13 +97,21 @@ Gere clipe a clipe, em ordem, porque o clipe N+1 depende do último quadro do N:
 Sem o MCP, gere pelo Flow (navegador). No plano gratuito só há o Veo 3.1 Lite, que **não usa
 imagens de referência**: gere antes o primeiro quadro no Nano Banana (produto exato + mãos +
 cenário) e use-o como "Início" do vídeo — texto sozinho troca a identidade do produto.
+Gere **2 a 3 versões** de cada quadro inicial (x2/x3 no Nano Banana custa 0 crédito), aplique o
+QC e escolha a melhor; só o vídeo gasta crédito.
 Se um vídeo falhar duas vezes ("Não foi possível gerar o vídeo"), ligue "Retornar vídeos sem
 áudio" nas configurações do projeto e repita — a falha costuma vir da geração de áudio (ver regra
 12 em `references/artefatos.md`).
 
-### 6. Montagem e histórico
+### 6. Montagem, publicação e histórico
 Junte os clipes na ordem (ffmpeg concat), deixe ~1 s limpo no final para texto/CTA e coloque uma
 trilha única na edição. Por fim, acrescente a linha do vídeo em `projetos/<produto>/historico.md`.
+
+O QC do Claude (métricas, folhas, 3 passadas) é **triagem**: ele não assiste ao vídeo em movimento.
+Entregue os vídeos com a nota da triagem; a aprovação para **publicar** é do usuário, assistindo no
+celular, em tela cheia, na velocidade normal. Ao publicar no TikTok, ative o rótulo de conteúdo
+gerado por IA (o Veo também grava a marca d'água invisível SynthID). "Parecer real" é meta de
+qualidade, não de esconder a origem.
 
 ## Formato de saída
 
@@ -108,10 +122,13 @@ Gere um arquivo Markdown por vídeo em `projetos/<produto>/<data>-<modelo>/rotei
 ## Briefing (resumo)
 ## Modelo e variação          ← modelo escolhido + valor de cada eixo de variação
 ## Bíblia de continuidade (v1)      ← bloco yaml
-## Lista de planos                  ← tabela
+## Lista de planos                  ← tabela, com risco e substituição por plano
 ## Prompts por clipe                ← um subtítulo por clipe: ferramenta MCP, argumentos, imagens, prompt
 ## Montagem
 ## Checklist de revisão
+## Resultados                       ← por vídeo: tentativas, falhas, defeitos (taxonomia de
+                                       artefatos.md), nota da triagem e status
+                                       (gerado | reprovado: <defeito> | aprovado pelo usuário)
 ```
 
 Explique ao usuário, em português, as escolhas criativas principais (por que esse gancho, como a

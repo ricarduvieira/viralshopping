@@ -95,7 +95,9 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
     por cima da peça.
 11. **Pegada fixa.** Diga onde cada mão segura e que ela não muda ("right hand grips the hem at the
     left side and keeps that grip while lifting"). Para trocar o ponto de pegada, a mão precisa soltar
-    e pegar de novo — de preferência em outro clipe.
+    e pegar de novo — de preferência em outro clipe. Trave também os polegares quando o produto tem
+    logo ou detalhe na face voltada para a câmera ("thumbs stay on the rear edge, never over the
+    logo"): sem isso eles deslizam para a frente e cobrem o logo (fone, clipe 16).
 12. **Áudio:** prefira descrever 1–2 sons simples. No Flow gratuito o áudio falha ou sai baixo com
     frequência (rodada 2: 2 de 5 mudos, 3 de 5 entre −35 e −41 LUFS); planeje foley/normalização na
     montagem desde o início.
@@ -107,6 +109,34 @@ e as taxonomias de pesquisa (GenVID, DAVID-XR1, Skyra, VBench). Leia nas etapas 
       primeira com "Retornar vídeos sem áudio" ligado nas configurações do projeto. Tirar a marca
       do prompt não resolveu. Regra: falhou uma vez → "Tentar de novo"; falhou de novo → ligue o
       "sem áudio" e repita (a falha é reembolsada). Registre quais clipes saíram mudos.
+
+## 2b. Risco da ação (classifique cada plano antes de gerar)
+
+Nas nossas rodadas, as notas 8 vieram todas de ações de risco baixo e as notas 1–6 de ações de
+risco alto. Com 5 vídeos por dia, escolher a ação certa vale mais que corrigir depois. Pesquisas
+sobre geradores de vídeo apontam o mesmo: o realismo quebra no movimento, e mãos em primeira pessoa
+manipulando objetos são o caso mais difícil.
+
+| Risco | Ações (do nosso catálogo) |
+|---|---|
+| **ALTO** | girar ou virar o produto ou a peça; erguer peça mole no ar; mecanismo pequeno sem quadro "Fim" (deslizar haste, abrir trava); produto saindo pela borda do quadro; trocar a pegada; soltar o produto e tirar as mãos; mais de uma mudança de estado no clipe; sair de recipiente fechado |
+| **MÉDIO** | tirar da caixa já aberta; erguer produto rígido segurando com as duas mãos; apoiar o produto em outro lugar; abrir uma tampa |
+| **BAIXO** | segurar com contato até o fim; produto apoiado com a mão sobre ele; apertar/tocar para mostrar textura; aproximar pouco da câmera; erguer alguns centímetros e segurar |
+
+Regras:
+- Plano ALTO não vai para geração: aplique uma substituição (abaixo) até virar MÉDIO ou BAIXO.
+- No máximo **1 plano MÉDIO por rodada**; os outros, BAIXO. Para os vídeos não ficarem iguais,
+  varie o modelo, o cenário, a luz e o lugar — não a dificuldade da ação.
+- Se o pedido do usuário exigir uma ação ALTO, avise antes de gastar créditos, proponha a
+  substituição e só gere o original se ele confirmar (avisando que a chance de defeito é alta).
+
+| Substituição | Exemplo |
+|---|---|
+| Mostrar o resultado já pronto | "deslizar a haste" → haste já estendida, mão segurando parada |
+| Reduzir a um gesto | "girar o fone para mostrar os dois lados" → segurar de frente; o outro lado em outro clipe |
+| Mostrar antes do ato | "colocar na cabeça" → erguer até a altura do rosto e cortar na edição |
+| Primeiro e último quadro | "virar a blusa" → quadro inicial de frente, quadro final de costas |
+| Dividir em clipes | "abrir a caixa e tirar o produto" → um clipe por etapa |
 
 ## 3. Detecção (depois de gerar) — QC obrigatório
 

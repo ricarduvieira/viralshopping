@@ -82,7 +82,8 @@ Avoid: <bloco evitar da bíblia>
 
 ## Boas práticas de redação
 
-- Verbos concretos e lentos: "slowly lifts", "gently presses", "turns a quarter turn".
+- Verbos concretos e lentos: "slowly lifts", "gently presses", "holds still". Evite girar
+  ("turns", "rotates", "spins"): é risco ALTO (`artefatos.md` §2b).
   Movimentos rápidos borram as mãos.
 - Diga **onde** no quadro: "enters from the bottom-right corner", "centered in the frame".
 - Marque o tempo da ação em segundos aproximados.

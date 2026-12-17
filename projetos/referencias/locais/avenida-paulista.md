@@ -13,6 +13,14 @@ domingos ("Paulista Aberta").
 4. **Ciclovia vermelha** no canteiro central, com a avenida de várias faixas dos dois lados.
 5. **Parque Trianon** — mata densa e verde em frente ao MASP, do outro lado da avenida.
 
+## Detalhes fixos (o QC confere)
+
+- MASP: **4 pilares** vermelhos (2 de cada lado) e **2 vigas** vermelhas horizontais sobre a caixa;
+  caixa de concreto e vidro suspensa; vão livre aberto embaixo, piso de concreto cinza.
+- Ciclovia: vermelha, no canteiro **central**, não na calçada.
+- Antenas: treliça vermelha e branca, no **alto** dos prédios.
+- Trianon fica do **outro lado** da avenida em relação ao MASP.
+
 ## Pontos de câmera
 
 | Ponto | O que aparece ao fundo | Bloco |

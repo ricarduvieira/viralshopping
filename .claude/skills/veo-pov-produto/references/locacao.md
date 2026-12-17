@@ -25,6 +25,8 @@ tem:
 - **Pontos de câmera** — 4 a 6 lugares dentro do local, cada um com o marco que aparece ao fundo.
 - **Luz** — horários bons e direção do sol; como fica à noite.
 - **Som ambiente** — 2 ou 3 sons simples e constantes.
+- **Detalhes fixos** — o que não pode mudar no marco: quantidade, cor, forma e posição (ex.: MASP
+  com 4 pilares vermelhos e 2 vigas). Quem conhece o lugar percebe o erro.
 - **Evitar** — o que a IA erra ou o que traz risco ali: rostos nítidos, placas e letreiros
   legíveis, marcas de lojas, logos de transporte/empresas.
 - **Bloco LOCATION** (inglês, colar literalmente) por ponto de câmera.
@@ -42,8 +44,9 @@ para o Nano Banana/Veo. Fotos tiradas pelo próprio usuário podem ir, e deixam 
 3. **Gente só como borrão distante.** "no people close to the camera, distant pedestrians only as
    soft blurred shapes, no recognizable faces".
 4. **Nada de texto legível no fundo.** Placas, letreiros e telões desfocados.
-5. **Ação simples e com contato** (regras 8e/8f de `artefatos.md`): segurar e erguer, aproximar da
-   câmera, girar pouco, apertar a almofada. As mãos terminam segurando o produto.
+5. **Ação simples e com contato** (regras 8e/8f e risco BAIXO em `artefatos.md` §2b): segurar e
+   erguer, aproximar da câmera, apertar a almofada. Nada de girar. As mãos terminam segurando o
+   produto.
 6. **Fundo parado ou com movimento suave e natural** (carros passando ao longe, árvores ao vento).
    Peça "the background stays the same place for the whole clip" — sem isso o Veo pode trocar o
    cenário no meio.
@@ -61,7 +64,8 @@ para o Nano Banana/Veo. Fotos tiradas pelo próprio usuário podem ir, e deixam 
 
 Além do checklist de `artefatos.md`:
 - **Quadro inicial:** dá para reconhecer o lugar só olhando? (se não, regere com o marco mais
-  visível); há rosto nítido, texto legível ou marca de loja? (se sim, regere).
+  visível); os detalhes fixos da ficha estão certos (contagem, cor, forma)? há rosto nítido, texto
+  legível ou marca de loja? (se sim, regere).
 - **Vídeo:** o fundo continua o mesmo lugar até o fim? o marco deforma (pilares que somem,
   prédio que muda de forma)? alguém se aproxima da câmera?
 

@@ -36,7 +36,7 @@ Todos os modelos respeitam a gramática POV (`gramatica-pov.md`) e a bíblia de 
 |---|---|---|---|
 | 1 | gancho + abertura | caixa fechada já no quadro; mão direita puxa o lacre e levanta a tampa | — (referências do produto/caixa) |
 | 2 | revelação | afastar o papel de seda; produto aparece; mão esquerda o retira | quadro-ponte |
-| 3 | hero | produto erguido na altura do olhar, girado devagar; pousado em cima da caixa | quadro-ponte |
+| 3 | hero | produto erguido na altura do olhar, já de frente, segurado parado (não girar: risco ALTO); pousado em cima da caixa | quadro-ponte |
 
 **Fone:** caixa → case → fone dentro do case; fim com o fone em cima do case aberto.
 **Blusa:** sacola/caixa → papel de seda → blusa dobrada; fim com a blusa estendida sobre a cama.
